@@ -20,6 +20,5 @@ export const CALENDAR_EVENTS = [
   {"title": "Pena Lab Project Meeting 2 [Room PDB A204]", "date": "2026-02-09T18:00", "location": "Psychology Department Building, Psychology Dept Bldg, 1107 W Call St, Tallahassee, FL 32304, USA", "blurb": "", "image": "images/placeholder.jpg"},
   {"title": "Pena Lab Project Meeting 1 [Room PDB A204]", "date": "2026-02-04T18:00", "location": "Psychology Department Building, 1107 W Call St, Tallahassee, FL 32304, USA", "blurb": "", "image": "images/placeholder.jpg"},
   {"title": "[CNS] - Projects Start Window", "date": "2026-02-02T18:00", "location": "TBA", "blurb": "", "image": "images/placeholder.jpg"},
-  {"title": "End of Semester GBM / Project Presentations", "date": "2025-11-20T18:00", "location": "Time TBD Location TBD", "blurb": "", "image": "images/placeholder.jpg"},
-  {"title": "Social/Fundraiser", "date": "2025-10-24T18:00", "location": "Time TBD - Location TBD", "blurb": "", "image": "images/placeholder.jpg"}
+  {"title": "End of Semester GBM / Project Presentations", "date": "2025-11-20T18:00", "location": "Time TBD Location TBD", "blurb": "", "image": "images/placeholder.jpg"}
 ];
